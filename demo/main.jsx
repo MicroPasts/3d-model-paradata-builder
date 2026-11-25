@@ -13,7 +13,7 @@ function Demo() {
         >
             <div className="max-w-5xl mx-auto mb-4 flex items-center justify-between">
                 <span className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                    @micropasts/paradata-builder
+                    @micropasts/3d-model-paradata-builder
                 </span>
                 <button
                     type="button"

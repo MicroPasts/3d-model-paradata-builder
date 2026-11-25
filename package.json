@@ -2,13 +2,21 @@
   "name": "@micropasts/3d-model-paradata-builder",
   "version": "0.1.0",
   "description": "Zero-dependency React JSX paradata JSON and CSV generator for 3D cultural heritage viewers",
+  "author": "Daniel Pett",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micropasts/3d-model-paradata-builder.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
-  "main": "./dist/paradata-builder.umd.cjs",
-  "module": "./dist/paradata-builder.js",
+  "main": "./dist/3d-model-paradata-builder.umd.cjs",
+  "module": "./dist/3d-model-paradata-builder.js",
   "exports": {
     ".": {
-      "import": "./dist/paradata-builder.js",
-      "require": "./dist/paradata-builder.umd.cjs"
+      "import": "./dist/3d-model-paradata-builder.js",
+      "require": "./dist/3d-model-paradata-builder.umd.cjs"
     },
     "./styles.css": "./dist/styles.css"
   },
