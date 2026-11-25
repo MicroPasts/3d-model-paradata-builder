@@ -1,4 +1,4 @@
-# @micropasts/paradata-builder
+# @micropasts/3d-model-paradata-builder
 
 A React editor for creating, importing, and exporting structured paradata for
 3D cultural heritage and photogrammetry workflows. It provides a live JSON
@@ -33,7 +33,7 @@ React is not bundled as a runtime dependency; install it in your application.
 ## Install
 
 ```sh
-npm install @micropasts/paradata-builder
+npm install @micropasts/3d-model-paradata-builder
 ```
 
 If your app does not already depend on React and React DOM, install them too:
@@ -48,8 +48,8 @@ Import the component and the package stylesheet in your application entry
 point:
 
 ```jsx
-import { ParadataBuilder } from '@micropasts/paradata-builder';
-import '@micropasts/paradata-builder/styles.css';
+import { ParadataBuilder } from '@micropasts/3d-model-paradata-builder';
+import '@micropasts/3d-model-paradata-builder/styles.css';
 
 const startingRecord = {
   recordId: 'BM-2300',
@@ -227,7 +227,7 @@ import ParadataBuilder, {
   normalizeDraft,
   buildCleanParadataRecord,
   paradataToCsv,
-} from '@micropasts/paradata-builder';
+} from '@micropasts/3d-model-paradata-builder';
 ```
 
 | Export | Description |
@@ -239,7 +239,7 @@ import ParadataBuilder, {
 | `buildCleanParadataRecord(draft)` | Trims and removes blank values/sections from a draft. |
 | `paradataToCsv(record)` | Serializes a record to CSV text. |
 
-The package stylesheet is available as the `@micropasts/paradata-builder/styles.css`
+The package stylesheet is available as the `@micropasts/3d-model-paradata-builder/styles.css`
 subpath. Import it from your application entry point when using the component.
 
 ## Develop this repository
