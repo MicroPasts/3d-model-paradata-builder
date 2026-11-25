@@ -1,0 +1,51 @@
+{
+  "name": "@micropasts/paradata-builder",
+  "version": "0.1.0",
+  "description": "Zero-dependency React JSX paradata JSON and CSV generator for 3D cultural heritage viewers",
+  "type": "module",
+  "main": "./dist/paradata-builder.umd.cjs",
+  "module": "./dist/paradata-builder.js",
+  "exports": {
+    ".": {
+      "import": "./dist/paradata-builder.js",
+      "require": "./dist/paradata-builder.umd.cjs"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:docs": "vite build --mode docs",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^6.2.0"
+  },
+  "keywords": [
+    "paradata",
+    "cultural-heritage",
+    "3d-viewer",
+    "photogrammetry",
+    "react",
+    "json",
+    "csv"
+  ],
+  "license": "MIT",
+  "allowScripts": {
+    "fsevents@2.3.3": true,
+    "esbuild@0.25.12": true
+  }
+}
