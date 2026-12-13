@@ -1,0 +1,1 @@
+import"./site-CglMD4nK.js";const e=document.querySelector(".site"),o=document.querySelector("#theme-toggle");o.addEventListener("click",()=>{const t=e.classList.toggle("dark");e.classList.toggle("light",!t),o.textContent=t?"Light mode":"Dark mode"});

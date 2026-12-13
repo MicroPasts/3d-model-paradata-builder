@@ -14,6 +14,12 @@ export default defineConfig(({ command, mode }) => {
             ? {
                   outDir: 'docs',
                   emptyOutDir: true,
+                  rollupOptions: {
+                      input: {
+                          main: resolve(__dirname, 'index.html'),
+                          documentation: resolve(__dirname, 'documentation/index.html'),
+                      },
+                  },
               }
             : isLibBuild
               ? {
@@ -22,10 +28,11 @@ export default defineConfig(({ command, mode }) => {
                     lib: {
                         entry: resolve(__dirname, 'src/index.js'),
                         name: 'ParadataBuilder',
+                        cssFileName: 'styles',
                         fileName: (format) =>
                             format === 'es'
-                                ? 'paradata-builder.js'
-                                : 'paradata-builder.umd.cjs',
+                                ? '3d-model-paradata-builder.js'
+                                : '3d-model-paradata-builder.umd.cjs',
                     },
                     rollupOptions: {
                         external: ['react', 'react-dom', 'react/jsx-runtime'],

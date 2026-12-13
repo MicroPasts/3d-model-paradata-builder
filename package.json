@@ -28,6 +28,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:docs": "vite build --mode docs",
+    "test": "npm run build && npm run build:docs && node --test tests/*.test.js",
     "preview": "vite preview"
   },
   "peerDependencies": {

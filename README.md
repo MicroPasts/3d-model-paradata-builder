@@ -9,7 +9,10 @@ preview and downloads JSON or a flattened CSV representation.
  on her [Chiriandreses Museum demo](https://evapchiri.github.io/chiriandresesmuseum/objects/chinese-rhyton.html) and the resulting files can be incorporated into the [GLB-viewer](https://github.com/micropasts/glb-viewer)
 
 The package is intended to be embedded in an existing React application. It
-does not provide a server, persistence layer, or domain-specific validation. [The demo](https://micropasts.github.com/3d-model-paradata-builder) can be used as a standalone product.
+does not provide a server, persistence layer, or domain-specific validation. The
+[live editor](https://micropasts.github.io/3d-model-paradata-builder/) can be
+used standalone; see the [documentation guide](https://micropasts.github.io/3d-model-paradata-builder/documentation/)
+for the editor and GLB Viewer integration.
 
 ## Features
 
@@ -251,8 +254,10 @@ npm install
 npm run dev
 ```
 
-The Vite development server runs the package demo. The demo shows the editor
-and lets you switch between light and dark themes.
+The Vite development server runs the demo and documentation guide. The demo
+shows the editor and lets you switch between light and dark themes. Documentation
+source lives in `documentation/`; the docs build generates the static site in
+`docs/`.
 
 Available scripts:
 
@@ -261,6 +266,7 @@ Available scripts:
 | `npm run dev` | Start the local Vite demo server. |
 | `npm run build` | Build the distributable library into `dist/`. |
 | `npm run build:docs` | Build the demo site into `docs/` for static hosting. |
+| `npm test` | Build and check the package entry points and generated site links. |
 | `npm run preview` | Preview a production build locally. |
 
 The library build emits an ES module, a UMD/CommonJS-compatible bundle, and

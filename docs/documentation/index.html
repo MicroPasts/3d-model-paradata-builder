@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Guide to creating, exporting and using 3D model paradata with the MicroPasts GLB Model Viewer." />
+    <title>Documentation | 3D Model Paradata Builder</title>
+    <script type="module" crossorigin src="../assets/documentation-BcTbnwtm.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/site-CglMD4nK.js">
+    <link rel="stylesheet" crossorigin href="../assets/site-c7qbzkLg.css">
+  </head>
+  <body>
+    <div class="site dark">
+      <a class="skip-link" href="#main-content">Skip to documentation content</a>
+      <header class="site-header">
+        <div class="header-inner">
+          <a class="brand" href="../index.html"><img class="brand-logo" src="data:image/webp;base64,UklGRjwGAABXRUJQVlA4IDAGAAAQJACdASp6AHcAPsFQokunpKMhtPQ+iPAYCWUBBgGThDtacKP/SeMQGftXlvMKtOFJtei8WbZrfFUpYkahej91h4XJsbV9Mk4H/4+grUoxLr/yESRDV9MRfY8F0WKgi7IrKV6m3+k2lRB0qOKbfciXlH8Od56K9WvLRqq/rRR877IJVufTGPWNTmqjvDCJRU7Z+IRMEnsV14KHlXkg7rUpSUgUCGgdxUQM7yeSpwsu4fBlnG1lALsbY8W99CjwT15R7mith1rIHFRuGiUnHmH1WFollLycLntvHfEkF+N2BLBKGgwnFtqEsVAALv/L+4w75bwOzzoAr2GQaTDQypieYae/rV8sBrvx1T+eNgg31IbC74fgGlNntf/f+EGgb41QRKo50to0JGAA/vrCIY4+KkD2aJt6jB5j2uK6YB7Ap2WKIyumBFNAHgR46kxxt1eUJLJex//fdKsIFIt7b8nMGp1xLFT7FA9vHzbMtsMWcvOHeKfjKA02B7GFyBshiQSAQ+JmVcyJH9MGcBmOKUsayFwTwhdPAZeblFXXTkTmKF4yHK4Yc2jwJHK3gSYy+QK6cC1K2oZ/VbtPqg/1mbR45yk9bKHKK8ppE/jwPnPRnRKfsrM04M32C4w30pIHPLijC43iUM5dX9xXX0PkPRoTn+NjOif5YD5zpqI4G+IAslYRk3O64J2A51MF63nBJwHBQVy/g62iX8qQxObG2gjEmy6VP/L5gVexhPTSibKXUkvX/9U/wCv0U1q98fLPQ1RHTLjKe+GAzyCZ2RN7U+gmIIzIZyDhtQd0EaDsw1cQDKO/0JNi7jfO9/xBgdeStSVVrVYj7lsPPzohxeXBfeLTztRhJkNNZC0t1pDTmk9VYLCfBknt6J2nJ8bZ41cy9djgGLJ0abCf9bzetlZlrunuwOUQImnToaOYNiUsVu6PibwsPTZ9Wf5t9w5fCT4WZh2Q9cH5ojNmqBIJtWK9c9Vk++/4MIElTQmdn7Kbm02b6mCcEO6shps/RWRurn+PPUpYfULk9evnrFaA5NE6/sE6Hz6lmD9KADg9ZAEWL+h5YFogCRTrt6qFaoJpgx/udX7NOdH8frApfL3qnZkCixUlY9szP0lFH+s51wCm7hIE5iLo+TbY8JXXoll0MngUh4brrL7l+3brbFjFuCLS6Im+fhN/76HL+Mx2k/8apl2Wqw+b/VrmaNbxTpnwZi0ic2+F1o/kct6kwwtgt57DB72FaoO6olqYApEzr+t/CgrX2TGMy55/3IuX8HhIQhpagWrV4BEB+DTIUs8owf901b/Fecp8Ucv70yGZtlIG+4nf/PxkaJbOktc72KXJ0xPtAStIk9KemsLHwcOabE0mbCeZ3FS8t2Pfg0xLe49ILehMjhcKyy2kdWc43LmRCaSxfZc/xvrDrCUDTt9cpIJU88bJ8/Dka1OcScHb5iC0iQxfd+EEgNdYUBdfU/nwesOEziUQdlokeebqDu/ZKAw7LfRphQQK9d6RZFVPPO16lt2Cm9I3cXlvH1VGa57fZiMJ/aVcMNMuz/MDP8FzREMd39lssRXtItkji1Vt+zbqpGuASn7KlG5zTs+SQpvpKog4dwhoRwFbQuaYbUY99qBZtFhwrbNFeYx16X5ywpOr/K9tI8/qpPKPfb+Ew9L4cgqGLEO1L+KXReu64vn/321i9mJN9LVvfFYfkez6VQZf8rQqriazL2C2/H/TUSUnW2YzPLyi02O7CnLKXa6AQFUh4o6u+O+JIrpDhVcKT17Z3e8u7HVKQMYwyvRE2E3DO3MPPWsvEIQLZb6jkTg3ew0v45O5m2geVIxWz/q8MjQowxssXaPqXB/f+XysbohkvKNyz7nGKsAjrOwaSxhJyHGfO5+ffgPm98+lDGWx9UcspiHYkpsXaGSuXLSruP1EOYuLpYNTTI3jrzwfgLTwCvWprA9qy6zAtJQTXTr7PvCbXbB3dR6sskDOzfvXkQ+KfwaHT4aI2SPhFszl5IxZn8yE3mUI7EfE5D4cMkzhaYrq+GOPh4nFlxqZdGHwSj3ifJue4Qmcqb+QHvD4PHYk7Eng3p4OouxCvoQxGgBzi1xUwJ7dhWF8yDl3mo0MJL4swDeRwAA=" alt="MicroPasts" /> Paradata Builder <span class="badge">Docs</span></a>
+          <nav class="header-nav" aria-label="Main navigation">
+            <button id="theme-toggle" type="button">Light mode</button>
+            <a href="https://github.com/MicroPasts/3d-model-paradata-builder">GitHub</a>
+            <a class="button primary" href="../index.html#editor">Launch live editor</a>
+          </nav>
+        </div>
+      </header>
+      <div class="docs-layout">
+        <nav class="docs-nav" aria-label="Documentation sections">
+          <strong>Guide</strong>
+          <a href="#overview">Overview</a>
+          <a href="#getting-started">Getting started</a>
+          <a href="#glb-viewer">GLB Viewer integration</a>
+          <a href="#react">React integration</a>
+          <a href="#record-format">Record format</a>
+          <a href="#exports">Import and export</a>
+          <a href="#api">API reference</a>
+          <a href="#development">Development</a>
+        </nav>
+        <main class="docs-content" id="main-content">
+          <p class="section-kicker">Documentation</p>
+          <h1 id="overview">3D Model Paradata Builder</h1>
+          <p>Document the decisions and processes behind a 3D model. This React editor creates structured JSON records that can be presented alongside models in the <a href="https://micropasts.github.io/glb-viewer/">MicroPasts GLB Model Viewer</a>, as well as a flattened CSV for other workflows.</p>
+          <p>The editor runs in the browser. It does not provide a server, storage or formal schema validation.</p>
+
+          <h2 id="getting-started">Getting started</h2>
+          <ol>
+            <li>Open the <a href="../index.html#editor">live editor</a> and enter an object ID or title.</li>
+            <li>Fill in the sections relevant to your model, such as capture equipment, processing and texture provenance. Blank fields are omitted.</li>
+            <li>Review the live JSON preview, then download JSON for the viewer or CSV for a spreadsheet. Download your work before leaving the page.</li>
+            <li>Use <strong>Load JSON</strong> to continue editing a previously saved record.</li>
+          </ol>
+          <p class="notice">The builder does not upload files or automatically save your work. The JSON file is the record used by the viewer; CSV is a flattened export, not a viewer input or a re-import format.</p>
+
+          <h2 id="glb-viewer">Use a record with GLB Model Viewer</h2>
+          <p>Download the JSON and make it available to your application. Import or fetch it as an object, then pass that object to the viewer's <code>paradata</code> prop. The viewer can display it in its paradata drawer; the JSON does not contain the model itself.</p>
+          <pre><code>import ModelViewer from '@micropasts/glb-model-viewer';
+import '@micropasts/glb-model-viewer/style.css';
+import paradata from './object.paradata.json';
+
+export default function Model() {
+  return (
+    &lt;div style={{ height: 640 }}&gt;
+      &lt;ModelViewer modelUrl="/models/object.glb" paradata={paradata} /&gt;
+    &lt;/div&gt;
+  );
+}</code></pre>
+          <p>This example assumes your bundler supports JSON imports. The viewer is a separate package with its own installation and peer dependencies. See its <a href="https://github.com/MicroPasts/glb-viewer">documentation</a> for setup and other integration options.</p>
+          <p class="notice">The viewer supports some fields the builder does not edit, including <code>extraSections</code> and asset <code>downloadUrl</code>. These and other unknown properties are omitted from the builder's cleaned output, even when present in imported JSON. Keep the original file if you need those fields.</p>
+
+          <h2 id="react">Embed the editor in React</h2>
+          <p>Install the package and, if necessary, its React 18+ and React DOM peer dependencies:</p>
+          <pre><code>npm install @micropasts/3d-model-paradata-builder
+npm install react react-dom</code></pre>
+          <pre><code>import { ParadataBuilder } from '@micropasts/3d-model-paradata-builder';
+import '@micropasts/3d-model-paradata-builder/styles.css';
+
+const initialRecord = { recordId: 'BM-2300', title: 'Bronze object' };
+
+export default function App() {
+  return (
+    &lt;ParadataBuilder
+      initialRecord={initialRecord}
+      theme="dark"
+      onChange={(record) =&gt; console.log(record)}
+      onExportJson={(record, json) =&gt; console.log(json)}
+    /&gt;
+  );
+}</code></pre>
+          <p>The editor owns its state. <code>initialRecord</code> seeds or reloads it when a non-null value changes; <code>onChange</code> observes edits. It is not a controlled <code>value</code> component.</p>
+
+          <h2 id="record-format">Record format</h2>
+          <p>All sections are optional. Empty values and rows without both a label and value are omitted from cleaned records.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Property</th><th>Contents</th></tr></thead>
+            <tbody>
+              <tr><td><code>recordId</code>, <code>title</code></td><td>Object identifier and optional drawer title.</td></tr>
+              <tr><td><code>objectMetadata</code></td><td>Label and value rows describing the object.</td></tr>
+              <tr><td><code>processingSummary</code></td><td><code>fields</code> and <code>ratings</code> label/value rows.</td></tr>
+              <tr><td><code>textureMaps</code></td><td>Map name, provenance statuses and optional notes.</td></tr>
+              <tr><td><code>assessment</code>, <code>labNotes</code></td><td>Assessment rows and free-text post-processing notes.</td></tr>
+              <tr><td><code>captureTolerances</code>, <code>acquisitionChunks</code></td><td>Capture details and grouped acquisition settings.</td></tr>
+              <tr><td><code>derivedAssets</code></td><td>Processing software and details of derived files and meshes.</td></tr>
+            </tbody>
+          </table></div>
+          <p>See the <a href="https://github.com/MicroPasts/3d-model-paradata-builder#record-format">README record format</a> for a complete example and field details.</p>
+
+          <h2 id="exports">Import and export</h2>
+          <h3>JSON</h3>
+          <p>Load a JSON file to populate the editor. The preview, copy action and download use the cleaned record; the download ends in <code>.paradata.json</code>. Invalid JSON displays an error. Empty or missing sections receive editable defaults.</p>
+          <h3>CSV</h3>
+          <p>The CSV download ends in <code>.paradata.csv</code> and uses the columns <code>section,subsection,key,value,notes</code>. It is a flattened representation; texture statuses are joined with <code> | </code> and chunk and asset details are summarized. Formula-leading cells are prefixed with an apostrophe to reduce spreadsheet formula-injection risk.</p>
+
+          <h2 id="api">API reference</h2>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Prop</th><th>Default</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><code>initialRecord</code></td><td><code>null</code></td><td>Initial or replacement record.</td></tr>
+              <tr><td><code>theme</code></td><td><code>'dark'</code></td><td><code>'dark'</code> or <code>'light'</code>.</td></tr>
+              <tr><td><code>onChange</code></td><td><code>null</code></td><td>Receives the cleaned record on edits.</td></tr>
+              <tr><td><code>onExportJson</code></td><td><code>null</code></td><td>Receives the cleaned record and JSON string on download.</td></tr>
+              <tr><td><code>onExportCsv</code></td><td><code>null</code></td><td>Receives the cleaned record and CSV string on download.</td></tr>
+            </tbody>
+          </table></div>
+          <p>The package also exports <code>DEFAULT_RECORD</code>, <code>TEXTURE_STATUS_OPTIONS</code>, <code>normalizeDraft</code>, <code>buildCleanParadataRecord</code> and <code>paradataToCsv</code>. See the <a href="https://github.com/MicroPasts/3d-model-paradata-builder#public-exports">public exports reference</a>.</p>
+
+          <h2 id="development">Development and deployment</h2>
+          <pre><code>npm install
+npm run dev
+npm run build
+npm run build:docs</code></pre>
+          <p><code>build</code> creates the library in <code>dist/</code>; <code>build:docs</code> rebuilds the demo and guide in <code>docs/</code> for static hosting. The guide source is kept separately so it is preserved when the site is rebuilt.</p>
+          <footer class="site-footer"><span>@micropasts/3d-model-paradata-builder</span><a href="../index.html#editor">Open the live editor →</a></footer>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
